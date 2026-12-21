@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/0189-rotate-array) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/0283-move-zeroes) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/MohammedShoaib07/Leetcode-questions/tree/master/0268-missing-number) |
 ## Matrix
 |  |
